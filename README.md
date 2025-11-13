@@ -90,7 +90,7 @@ Berikut adalah grafik training loss dari proses QLoRA:
 ![Training Loss Curve](Assets/image/training-part1.png)
 
 Berikut adalah Response Model QLoRA:
-![Training Loss Curve 2](Assets/image/training-part2.png)
+![Training Loss Curve 2](Assets/image/postman.png)
 
 
 ## 🔮 Pengembangan Lanjutan
@@ -116,11 +116,16 @@ dan Sunda. Dataset dapat diperluas dengan:
 ### 2. Menggunakan dataset instruction tuning  
 Contoh berbentuk:
 
-```{"messages": [
-  {"role": "system", "content": "..."},
-  {"role": "user", "content": "..."},
-  {"role": "assistant", "content": "..."}
-]}```
+```json
+{
+  "messages": [
+    {"role": "system", "content": "..."},
+    {"role": "user", "content": "..."},
+    {"role": "assistant", "content": "..."}
+  ]
+}
+```
+
 
 akan membuat model lebih stabil ketika digunakan sebagai chatbot.
 
