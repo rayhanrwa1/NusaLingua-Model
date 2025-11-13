@@ -1,0 +1,910 @@
+
+// =============================================================
+// ================== DATASET JAWA ============================= 
+
+{"id":"jv_001","text":"Aku arep mangan dhisik.","lang":"jv"}
+{"id":"jv_002","text":"Kowe lagi ngapa saiki?","lang":"jv"}
+{"id":"jv_003","text":"Aja lali tugasmu rek.","lang":"jv"}
+{"id":"jv_004","text":"Iki regane pira yo?","lang":"jv"}
+{"id":"jv_005","text":"Kowe wis tangi durung?","lang":"jv"}
+{"id":"jv_006","text":"Aku kesel banget dina iki.","lang":"jv"}
+{"id":"jv_007","text":"Matur nuwun sanget yo mas.","lang":"jv"}
+{"id":"jv_008","text":"Yen wis rampung kabari aku.","lang":"jv"}
+{"id":"jv_009","text":"Ngopo kok kowe ngene tok?","lang":"jv"}
+{"id":"jv_010","text":"Aku rene wae yo.","lang":"jv"}
+{"id":"jv_011","text":"Wis mangan durung?","lang":"jv"}
+{"id":"jv_012","text":"Aku arep lunga sek.","lang":"jv"}
+{"id":"jv_013","text":"Sesuk ojo lali teka yo.","lang":"jv"}
+{"id":"jv_014","text":"Ngene iki lho carane.","lang":"jv"}
+{"id":"jv_015","text":"Iki tak goleki saka wingi.","lang":"jv"}
+{"id":"jv_016","text":"Aja rame-rame disek.","lang":"jv"}
+{"id":"jv_017","text":"Kowe kok telat meneh?","lang":"jv"}
+{"id":"jv_018","text":"Aku ora ngerti maksude.","lang":"jv"}
+{"id":"jv_019","text":"Yowes ben, ora masalah.","lang":"jv"}
+{"id":"jv_020","text":"Opo iki jenenge?","lang":"jv"}
+{"id":"jv_021","text":"Kowe takon wae terus.","lang":"jv"}
+{"id":"jv_022","text":"Aku meh turu iki.","lang":"jv"}
+{"id":"jv_023","text":"Mangke dalu ati-ati yo.","lang":"jv"}
+{"id":"jv_024","text":"Sampun nedha?","lang":"jv"}
+{"id":"jv_025","text":"Mangga pinarak dhisik.","lang":"jv"}
+{"id":"jv_026","text":"Kulo badhe tindak sek.","lang":"jv"}
+{"id":"jv_027","text":"Sampun rampung pakaryane.","lang":"jv"}
+{"id":"jv_028","text":"Nggih monggo dipun cek dhisik.","lang":"jv"}
+{"id":"jv_029","text":"Nopo panjenengan sampun siyap?","lang":"jv"}
+{"id":"jv_030","text":"Daleme pundi yo iki?","lang":"jv"}
+{"id":"jv_031","text":"Le, ojo nakal yo.","lang":"jv"}
+{"id":"jv_032","text":"Iki bocah kok rame temen.","lang":"jv"}
+{"id":"jv_033","text":"Wingi aku ketemu kowe.","lang":"jv"}
+{"id":"jv_034","text":"Aja padha gelo.","lang":"jv"}
+{"id":"jv_035","text":"Aku mung golek udara seger.","lang":"jv"}
+{"id":"jv_036","text":"Neng ngendi omahe?","lang":"jv"}
+{"id":"jv_037","text":"Iki kudu digatekke apik-apik.","lang":"jv"}
+{"id":"jv_038","text":"Aja ngono ah, ora lucu.","lang":"jv"}
+{"id":"jv_039","text":"Kowe kok meneng wae?","lang":"jv"}
+{"id":"jv_040","text":"Ora usah kuatir yo.","lang":"jv"}
+{"id":"jv_041","text":"Aku mung guyon sek.","lang":"jv"}
+{"id":"jv_042","text":"Sepurane yen aku salah.","lang":"jv"}
+{"id":"jv_043","text":"Nek ngono ayo cepetan.","lang":"jv"}
+{"id":"jv_044","text":"Iki dudu duweke aku.","lang":"jv"}
+{"id":"jv_045","text":"Mangan bareng-bareng yuk.","lang":"jv"}
+{"id":"jv_046","text":"Kowe apik tenan dina iki.","lang":"jv"}
+{"id":"jv_047","text":"Aku wis tekan omah.","lang":"jv"}
+{"id":"jv_048","text":"Ngenteni aku sek yo.","lang":"jv"}
+{"id":"jv_049","text":"Iki wektu sing pas.","lang":"jv"}
+{"id":"jv_050","text":"Ayo padha sinau bareng.","lang":"jv"}
+{"id":"jv_051","text":"Kowe lucu temen.","lang":"jv"}
+{"id":"jv_052","text":"Opo kowe serius?","lang":"jv"}
+{"id":"jv_053","text":"Iki penting banget lho.","lang":"jv"}
+{"id":"jv_054","text":"Aku ora yakin karo iki.","lang":"jv"}
+{"id":"jv_055","text":"Wong kono podo rame kabeh.","lang":"jv"}
+{"id":"jv_056","text":"Aja nganti kelangan iki.","lang":"jv"}
+{"id":"jv_057","text":"Iki tak balekke sesuk.","lang":"jv"}
+{"id":"jv_058","text":"Kowe wes ngerti durung?","lang":"jv"}
+{"id":"jv_059","text":"Mangkene wae luwih gampang.","lang":"jv"}
+{"id":"jv_060","text":"Aku isih bingung iki.","lang":"jv"}
+{"id":"jv_061","text":"Sakdurunge lunga, kabari yo.","lang":"jv"}
+{"id":"jv_062","text":"Iki mung coba-coba wae.","lang":"jv"}
+{"id":"jv_063","text":"Sakniki aku sibuk dhisik.","lang":"jv"}
+{"id":"jv_064","text":"Temenan iki lho.","lang":"jv"}
+{"id":"jv_065","text":"Ana apa kok rame?","lang":"jv"}
+{"id":"jv_066","text":"Aku ora krungu jelas.","lang":"jv"}
+{"id":"jv_067","text":"Iki kertas sopo yo?","lang":"jv"}
+{"id":"jv_068","text":"Aku mlebu sek yo.","lang":"jv"}
+{"id":"jv_069","text":"Koe ojo nesu terus.","lang":"jv"}
+{"id":"jv_070","text":"Iki kudu dilakoni bareng-bareng.","lang":"jv"}
+{"id":"jv_071","text":"Rasah suwe-suwe yo.","lang":"jv"}
+{"id":"jv_072","text":"Aku seneng karo iki.","lang":"jv"}
+{"id":"jv_073","text":"Iki podo wae karo wingi.","lang":"jv"}
+{"id":"jv_074","text":"Dadi ngene wae wis cukup.","lang":"jv"}
+{"id":"jv_075","text":"Wingi kowe lunga nang endi?","lang":"jv"}
+{"id":"jv_076","text":"Aku ora kepengin ribut.","lang":"jv"}
+{"id":"jv_077","text":"Koe ojo isin yo.","lang":"jv"}
+{"id":"jv_078","text":"Ngombe sik ben seger.","lang":"jv"}
+{"id":"jv_079","text":"Kowe pinter tenan saiki.","lang":"jv"}
+{"id":"jv_080","text":"Iki sing tak goleki.","lang":"jv"}
+{"id":"jv_081","text":"Aku seneng ndeleng kowe.","lang":"jv"}
+{"id":"jv_082","text":"Sak iki wae wis cukup.","lang":"jv"}
+{"id":"jv_083","text":"Aja wedi yo.","lang":"jv"}
+{"id":"jv_084","text":"Iki gampang kok.","lang":"jv"}
+{"id":"jv_085","text":"Tak bantu yen perlu.","lang":"jv"}
+{"id":"jv_086","text":"Ngene iki luwih becik.","lang":"jv"}
+{"id":"jv_087","text":"Aku ora masalah kok.","lang":"jv"}
+{"id":"jv_088","text":"Yen kowe setuju ayo wae.","lang":"jv"}
+{"id":"jv_089","text":"Kowe teka jam piro mau?","lang":"jv"}
+{"id":"jv_090","text":"Kowe iso luwih apik maneh.","lang":"jv"}
+{"id":"jv_091","text":"Sakjane aku mung nggodha.","lang":"jv"}
+{"id":"jv_092","text":"Iki tak catet disek.","lang":"jv"}
+{"id":"jv_093","text":"Aja nganti lali maneh.","lang":"jv"}
+{"id":"jv_094","text":"Iki kaya sing tak pikir.","lang":"jv"}
+{"id":"jv_095","text":"Aku isih nunggu kowe.","lang":"jv"}
+{"id":"jv_096","text":"Monggo dipun wangsuli.","lang":"jv"}
+{"id":"jv_097","text":"Sampun dipun cek kabeh.","lang":"jv"}
+{"id":"jv_098","text":"Piye kabarmu saiki?","lang":"jv"}
+{"id":"jv_099","text":"Aku lungguh dhisik yo.","lang":"jv"}
+{"id":"jv_100","text":"Ojo kuatir, kabeh apik.","lang":"jv"}
+{"id":"jv_201","text":"Sak iki aku kudu lunga dhisik.","lang":"jv"}
+{"id":"jv_202","text":"Kowe ngerti opo sing tak maksud?","lang":"jv"}
+{"id":"jv_203","text":"Tulung bukak lawange sebentar.","lang":"jv"}
+{"id":"jv_204","text":"Kowe wis rampung durung tugase?","lang":"jv"}
+{"id":"jv_205","text":"Aku pengin ngopi sek sadurunge mangkat.","lang":"jv"}
+{"id":"jv_206","text":"Ojo ngono, nggawe ati ora kepenak.","lang":"jv"}
+{"id":"jv_207","text":"Iki kudune rampung dina iki.","lang":"jv"}
+{"id":"jv_208","text":"Aku mbutuhake pitulunganmu saiki.","lang":"jv"}
+{"id":"jv_209","text":"Wingi kowe janji arep teka.","lang":"jv"}
+{"id":"jv_210","text":"Aja nganti kowe kelalen maneh.","lang":"jv"}
+{"id":"jv_211","text":"Suwene banget kowe tekan kene.","lang":"jv"}
+{"id":"jv_212","text":"Aku nemokake barang iki neng dalan.","lang":"jv"}
+{"id":"jv_213","text":"Iki tak wenehke kanggo kowe.","lang":"jv"}
+{"id":"jv_214","text":"Sapa sing tanggung jawab kene?","lang":"jv"}
+{"id":"jv_215","text":"Mbok menawa kowe iso nerangake.","lang":"jv"}
+{"id":"jv_216","text":"Opo iki ora kakehan yo?","lang":"jv"}
+{"id":"jv_217","text":"Sakdurunge mangkat, ayo cek dhisik.","lang":"jv"}
+{"id":"jv_218","text":"Sopo ngerti yen bakal kedadeyan kaya ngene.","lang":"jv"}
+{"id":"jv_219","text":"Tulung enggo logika sing tenan.","lang":"jv"}
+{"id":"jv_220","text":"Aku lagi nyusun rencana anyar.","lang":"jv"}
+{"id":"jv_221","text":"Ngenteni informasi luwih lanjut dhisik.","lang":"jv"}
+{"id":"jv_222","text":"Aku ora percaya karo omongan kuwi.","lang":"jv"}
+{"id":"jv_223","text":"Kowe kudu luwih ati-ati.","lang":"jv"}
+{"id":"jv_224","text":"Iki kesempatan apik kanggo kowe.","lang":"jv"}
+{"id":"jv_225","text":"Monggo mlebet rumiyin.","lang":"jv"}
+{"id":"jv_226","text":"Kulo nyuwun pangapunten sanget.","lang":"jv"}
+{"id":"jv_227","text":"Mangga dipun tampi dhisik.","lang":"jv"}
+{"id":"jv_228","text":"Pinten regine punika?","lang":"jv"}
+{"id":"jv_229","text":"Kulo langkung remen modin ingkang punika.","lang":"jv"}
+{"id":"jv_230","text":"Sampun suwe kulo mboten pirsa.","lang":"jv"}
+{"id":"jv_231","text":"Iki pancen angel dipahami.","lang":"jv"}
+{"id":"jv_232","text":"Ngapa kowe ora ngomong saka mau?","lang":"jv"}
+{"id":"jv_233","text":"Ayo padha nyoba bareng-bareng.","lang":"jv"}
+{"id":"jv_234","text":"Iki dudu solusi sing pas.","lang":"jv"}
+{"id":"jv_235","text":"Saben dina aku liwat kene.","lang":"jv"}
+{"id":"jv_236","text":"Tadi aku papasan karo dheweke.","lang":"jv"}
+{"id":"jv_237","text":"Aku ora paham kenapa bisa ngono.","lang":"jv"}
+{"id":"jv_238","text":"Iki kabeh mung salah paham.","lang":"jv"}
+{"id":"jv_239","text":"Kabeh wong uga ngerti bab iki.","lang":"jv"}
+{"id":"jv_240","text":"Suwun wis nulungi aku wingi.","lang":"jv"}
+{"id":"jv_241","text":"Kowe bisa nindakake luwih apik.","lang":"jv"}
+{"id":"jv_242","text":"Sakjane aku ora yakin karo iki.","lang":"jv"}
+{"id":"jv_243","text":"Aku mung kepengin ngerti pendapatmu.","lang":"jv"}
+{"id":"jv_244","text":"Tulung ojo rame dhisik.","lang":"jv"}
+{"id":"jv_245","text":"Iki perlu dirungokake tenanan.","lang":"jv"}
+{"id":"jv_246","text":"Sing penting kowe tetep semangat.","lang":"jv"}
+{"id":"jv_247","text":"Aku uga duwe rencana dhewe.","lang":"jv"}
+{"id":"jv_248","text":"Ora kabeh kudu kaya ngene.","lang":"jv"}
+{"id":"jv_249","text":"Iki mung pilihan siji saka akeh.","lang":"jv"}
+{"id":"jv_250","text":"Aku ora bakal lali iki.","lang":"jv"}
+{"id":"jv_251","text":"Iki mung simulasi sederhana.","lang":"jv"}
+{"id":"jv_252","text":"Sakniki aku kudu fokus dhisik.","lang":"jv"}
+{"id":"jv_253","text":"Neng pojokan kana ana kursi kosong.","lang":"jv"}
+{"id":"jv_254","text":"Sing penting tetep tenang.","lang":"jv"}
+{"id":"jv_255","text":"Ora kabeh kaya sing katon.","lang":"jv"}
+{"id":"jv_256","text":"Aku ora masalah yen kowe teko telat.","lang":"jv"}
+{"id":"jv_257","text":"Ayo goleki solusi bareng-bareng.","lang":"jv"}
+{"id":"jv_258","text":"Iki ora sah digampangke.","lang":"jv"}
+{"id":"jv_259","text":"Kowe bisa njlentrehake luwih rinci?","lang":"jv"}
+{"id":"jv_260","text":"Aku sudah ngerti saiki.","lang":"jv"}
+{"id":"jv_261","text":"Opo wae sing kedadeyan, ojo nyerah.","lang":"jv"}
+{"id":"jv_262","text":"Mangkene wae wis cukup.","lang":"jv"}
+{"id":"jv_263","text":"Iki bakal tak catet.","lang":"jv"}
+{"id":"jv_264","text":"Kowe wis mriksa kabeh durung?","lang":"jv"}
+{"id":"jv_265","text":"Muga-muga dina iki lancar.","lang":"jv"}
+{"id":"jv_266","text":"Aku kerep liwat kene.","lang":"jv"}
+{"id":"jv_267","text":"Iki angel dijelaske.","lang":"jv"}
+{"id":"jv_268","text":"Kulo taksih siyap-siyap rumiyin.","lang":"jv"}
+{"id":"jv_269","text":"Mangga dipun cek langkung rumiyin.","lang":"jv"}
+{"id":"jv_270","text":"Panjenengan saged ngentosi sakderenge mlebet.","lang":"jv"}
+{"id":"jv_271","text":"Niki sampun cekap tumrap dinten menika.","lang":"jv"}
+{"id":"jv_272","text":"Kulo nyuwun pirsa langkung cetha.","lang":"jv"}
+{"id":"jv_273","text":"Aja isin ngomong sing bener.","lang":"jv"}
+{"id":"jv_274","text":"Iki kudu dirampungke saiki.","lang":"jv"}
+{"id":"jv_275","text":"Kowe gelem melu ora?","lang":"jv"}
+{"id":"jv_276","text":"Aku pingin mandeg dhisik.","lang":"jv"}
+{"id":"jv_277","text":"Iki masih proses, sabar dhisik.","lang":"jv"}
+{"id":"jv_278","text":"Ngene iki gampang kok.","lang":"jv"}
+{"id":"jv_279","text":"Sakjane ora angel-angel banget.","lang":"jv"}
+{"id":"jv_280","text":"Tulung bukak jendhelane.","lang":"jv"}
+{"id":"jv_281","text":"Ngendi wae kowe mau?","lang":"jv"}
+{"id":"jv_282","text":"Iki ketoke ora pas panggonane.","lang":"jv"}
+{"id":"jv_283","text":"Aku nyiapke barang-barang sik.","lang":"jv"}
+{"id":"jv_284","text":"Wingi sore aku ketemu dheweke.","lang":"jv"}
+{"id":"jv_285","text":"Wingi wengi kowe ora onok.","lang":"jv"}
+{"id":"jv_286","text":"Iki wangsulane kowe?","lang":"jv"}
+{"id":"jv_287","text":"Aku durung yakin karo jawaban iki.","lang":"jv"}
+{"id":"jv_288","text":"Sakdurunge pindah, ayo rembugan sik.","lang":"jv"}
+{"id":"jv_289","text":"Aku ora pengin ngalem kowe.","lang":"jv"}
+{"id":"jv_290","text":"Yen ngono ayo cepet rampungke.","lang":"jv"}
+{"id":"jv_291","text":"Iki bakal dadi cathetan penting.","lang":"jv"}
+{"id":"jv_292","text":"Kowe kudu luwih teliti maneh.","lang":"jv"}
+{"id":"jv_293","text":"Aku bakal ngelingke yen perlu.","lang":"jv"}
+{"id":"jv_294","text":"Iki dudu perkara gampang.","lang":"jv"}
+{"id":"jv_295","text":"Sakjane iki ora beres.","lang":"jv"}
+{"id":"jv_296","text":"Opo aku kudu nunggu maneh?","lang":"jv"}
+{"id":"jv_297","text":"Aja nganti salah paham meneh.","lang":"jv"}
+{"id":"jv_298","text":"Aku ora ngerti kenapa dadi kaya ngene.","lang":"jv"}
+{"id":"jv_299","text":"Aku bakal lunga sebentar.","lang":"jv"}
+{"id":"jv_300","text":"Iki kudu ditindak lanjuti.","lang":"jv"}
+{"id":"jv_301","text":"Ayo padha nyusun jadwal anyar.","lang":"jv"}
+{"id":"jv_302","text":"Aku lagi ngenteni kabarmu.","lang":"jv"}
+{"id":"jv_303","text":"Iki kudu digatekake luwih serius.","lang":"jv"}
+{"id":"jv_304","text":"Kowe ngerti dalane ora?","lang":"jv"}
+{"id":"jv_305","text":"Aku lagi mikir rencana liyane.","lang":"jv"}
+{"id":"jv_306","text":"Tulung cekna meneh yo.","lang":"jv"}
+{"id":"jv_307","text":"Aja mangkat dhisik tanpa ngomong.","lang":"jv"}
+{"id":"jv_308","text":"Aku kelingan sesuatu penting.","lang":"jv"}
+{"id":"jv_309","text":"Iki pancen kahanan angel.","lang":"jv"}
+{"id":"jv_310","text":"Kowe kudu tetep optimis.","lang":"jv"}
+{"id":"jv_311","text":"Monggo dipun serat rumiyin.","lang":"jv"}
+{"id":"jv_312","text":"Sampun nate krungu warta punika?","lang":"jv"}
+{"id":"jv_313","text":"Niki wonten ingkang kirang pas.","lang":"jv"}
+{"id":"jv_314","text":"Panjenengan saged nyobi malih.","lang":"jv"}
+{"id":"jv_315","text":"Aku lagi golek suasana anyar.","lang":"jv"}
+{"id":"jv_316","text":"Sakjane iki ora parah-parah banget.","lang":"jv"}
+{"id":"jv_317","text":"Ngomonge kudu pelan-pelan wae.","lang":"jv"}
+{"id":"jv_318","text":"Iki ndadekake aku bingung.","lang":"jv"}
+{"id":"jv_319","text":"Kowe ora duwe ide liyane?","lang":"jv"}
+{"id":"jv_320","text":"Aku isih pengin tetep nyoba.","lang":"jv"}
+{"id":"jv_321","text":"Nglangkah sethithik wae wis apik.","lang":"jv"}
+{"id":"jv_322","text":"Tekan kene, aku wis lega.","lang":"jv"}
+{"id":"jv_323","text":"Aku ora nyangka bakal kaya ngene.","lang":"jv"}
+{"id":"jv_324","text":"Kowe isih gelem nulungi aku?","lang":"jv"}
+{"id":"jv_325","text":"Aja nganti ketinggalan kesempatan.","lang":"jv"}
+{"id":"jv_326","text":"Iki wektu sing pas kanggo wiwitan anyar.","lang":"jv"}
+{"id":"jv_327","text":"Kowe kudu luwih percaya diri.","lang":"jv"}
+{"id":"jv_328","text":"Aku mung butuh wektu kanggo mikir.","lang":"jv"}
+{"id":"jv_329","text":"Iki dudu akhir saka kabeh.","lang":"jv"}
+{"id":"jv_330","text":"Ngapa kowe dadi sedih ngono?","lang":"jv"}
+{"id":"jv_331","text":"Aku isih nduwe harapan.","lang":"jv"}
+{"id":"jv_332","text":"Tulung terangna saka awal.","lang":"jv"}
+{"id":"jv_333","text":"Aku bakal nyimpen iki apik-apik.","lang":"jv"}
+{"id":"jv_334","text":"Kowe pancen luar biasa.","lang":"jv"}
+{"id":"jv_335","text":"Opo iki keputusan akhirmu?","lang":"jv"}
+{"id":"jv_336","text":"Aku ora bisa turu yen ora jelas.","lang":"jv"}
+{"id":"jv_337","text":"Iki mung peringatan cilik.","lang":"jv"}
+{"id":"jv_338","text":"Sira kudu luwih sabar maneh.","lang":"jv"}
+{"id":"jv_339","text":"Kowe harus belajar luwih giat.","lang":"jv"}
+{"id":"jv_340","text":"Aku ngerti iki abot kanggo kowe.","lang":"jv"}
+{"id":"jv_341","text":"Monggo dipun wangsuli rumiyin.","lang":"jv"}
+{"id":"jv_342","text":"Sampun kulo kirim sedaya berkasipun.","lang":"jv"}
+{"id":"jv_343","text":"Niki sampun saged dipun tindakake.","lang":"jv"}
+{"id":"jv_344","text":"Kulo ngaturaken panuwun sanget.","lang":"jv"}
+{"id":"jv_345","text":"Ayo rembugan sing apik.","lang":"jv"}
+{"id":"jv_346","text":"Iki mung masalah cilik tenan.","lang":"jv"}
+{"id":"jv_347","text":"Aku rumangsa luwih tenang saiki.","lang":"jv"}
+{"id":"jv_348","text":"Wingi dina sing rame banget.","lang":"jv"}
+{"id":"jv_349","text":"Aja ngrusak suasana sing wis apik.","lang":"jv"}
+{"id":"jv_350","text":"Kowe wis ngerti arahmu saiki?","lang":"jv"}
+{"id":"jv_351","text":"Aku mung nggolek jawaban sing pas.","lang":"jv"}
+{"id":"jv_352","text":"Iki kabeh mung proses lan wektu.","lang":"jv"}
+{"id":"jv_353","text":"Suwene banget proses iki rampung.","lang":"jv"}
+{"id":"jv_354","text":"Kowe butuh wektu kanggo mari.","lang":"jv"}
+{"id":"jv_355","text":"Aku percaya kowe bisa.","lang":"jv"}
+{"id":"jv_356","text":"Tulung aja nggedhekke masalah.","lang":"jv"}
+{"id":"jv_357","text":"Aku bakal nulungi yen dibutuhake.","lang":"jv"}
+{"id":"jv_358","text":"Iki mungkin luwih angel tinimbang sing dikira.","lang":"jv"}
+{"id":"jv_359","text":"Tadi aku krungu kabar anyar.","lang":"jv"}
+{"id":"jv_360","text":"Ngapa kowe diam wae saka tadi?","lang":"jv"}
+{"id":"jv_361","text":"Kowe pancen wong sing sabar.","lang":"jv"}
+{"id":"jv_362","text":"Aku ora sengaja nindakake kuwi.","lang":"jv"}
+{"id":"jv_363","text":"Iki mung masalah komunikasi.","lang":"jv"}
+{"id":"jv_364","text":"Aja nganti salah tebak.","lang":"jv"}
+{"id":"jv_365","text":"Aku pengin ngerti kabeh ceritane.","lang":"jv"}
+{"id":"jv_366","text":"Iki ora adil kanggo sapa wae.","lang":"jv"}
+{"id":"jv_367","text":"Ayo sesuk rembugan maneh.","lang":"jv"}
+{"id":"jv_368","text":"Kowe yen ngomong kudu jelas.","lang":"jv"}
+{"id":"jv_369","text":"Aku ora pengin gawe masalah.","lang":"jv"}
+{"id":"jv_370","text":"Iki salahku, ora usah disalahke wong liya.","lang":"jv"}
+{"id":"jv_371","text":"Saben wong nduwe kekurangan.","lang":"jv"}
+{"id":"jv_372","text":"Kowe butuh istirahat sek.","lang":"jv"}
+{"id":"jv_373","text":"Aku ora gelem nyerah.","lang":"jv"}
+{"id":"jv_374","text":"Iki mung awal saka perjalanan dawa.","lang":"jv"}
+{"id":"jv_375","text":"Kowe pancen pantes diapresiasi.","lang":"jv"}
+{"id":"jv_376","text":"Wingi aku ndeleng kowe ngono.","lang":"jv"}
+{"id":"jv_377","text":"Aku ora kepengin nggawe kowe bingung.","lang":"jv"}
+{"id":"jv_378","text":"Iki penting kanggo masa depanmu.","lang":"jv"}
+{"id":"jv_379","text":"Tulung pikirke meneh yo.","lang":"jv"}
+{"id":"jv_380","text":"Aja nganti kelangan kesempatan iki.","lang":"jv"}
+{"id":"jv_381","text":"Aku lagi cek kahanan saiki.","lang":"jv"}
+{"id":"jv_382","text":"Sakjane iki ora masalah besar.","lang":"jv"}
+{"id":"jv_383","text":"Ayo padha maju bareng.","lang":"jv"}
+{"id":"jv_384","text":"Ngene iki kudu direncanakake.","lang":"jv"}
+{"id":"jv_385","text":"Kowe kudu luwih kuat tinimbang wingi.","lang":"jv"}
+{"id":"jv_386","text":"Aku seneng karo progresmu.","lang":"jv"}
+{"id":"jv_387","text":"Iki kabeh kanggo kebaikanmu.","lang":"jv"}
+{"id":"jv_388","text":"Aku ora tau mikir kaya ngene sadurunge.","lang":"jv"}
+{"id":"jv_389","text":"Yen kowe butuh wektu, ngomong wae.","lang":"jv"}
+{"id":"jv_390","text":"Kowe dadi luwih dewasa saiki.","lang":"jv"}
+{"id":"jv_391","text":"Aku ora ngerti harus ngomong apa.","lang":"jv"}
+{"id":"jv_392","text":"Iki bakal dadi pengalaman penting.","lang":"jv"}
+{"id":"jv_393","text":"Wektune kanggo ngganti arah.","lang":"jv"}
+{"id":"jv_394","text":"Ayo pikirake alternatif liyane.","lang":"jv"}
+{"id":"jv_395","text":"Iki kabeh bisa dibahas pelan-pelan.","lang":"jv"}
+{"id":"jv_396","text":"Kowe ora salah, kahanan wae sing ora pas.","lang":"jv"}
+{"id":"jv_397","text":"Ayo coba maneh saka awal.","lang":"jv"}
+{"id":"jv_398","text":"Iki kesempatan besar kanggo sinau.","lang":"jv"}
+{"id":"jv_399","text":"Aku bakal nemenin kowe nganti rampung.","lang":"jv"}
+{"id":"jv_400","text":"Yen saiki ora bisa, yen mengko wae yo.","lang":"jv"}
+{"id":"jv_401","text":"Aku nyoba nerangake kanthi jelas.","lang":"jv"}
+{"id":"jv_402","text":"Kowe kudu luwih sabar karo proses iki.","lang":"jv"}
+{"id":"jv_403","text":"Iki dadi pengalaman anyar kanggo aku.","lang":"jv"}
+{"id":"jv_404","text":"Aku ora ngerti apa sing kudu dakkandhakake.","lang":"jv"}
+{"id":"jv_405","text":"Kabeh iki butuh wektu lan usaha.","lang":"jv"}
+{"id":"jv_406","text":"Aja gawe aku kuwatir.","lang":"jv"}
+{"id":"jv_407","text":"Aku mung butuh kejelasan sithik.","lang":"jv"}
+{"id":"jv_408","text":"Iki kudu dibahas luwih lanjut.","lang":"jv"}
+{"id":"jv_409","text":"Kowe bisa ndeleng saka sudut pandang liyane.","lang":"jv"}
+{"id":"jv_410","text":"Aku ngerti yen iki ora gampang kanggo kowe.","lang":"jv"}
+{"id":"jv_411","text":"Sakjane kowe wis nyoba sing paling apik.","lang":"jv"}
+{"id":"jv_412","text":"Aku ora gelem nyalahke sapa wae.","lang":"jv"}
+{"id":"jv_413","text":"Iki kabeh mung masalah wektu.","lang":"jv"}
+{"id":"jv_414","text":"Tulung gunakake kesempatan iki sak apik-apike.","lang":"jv"}
+{"id":"jv_415","text":"Aku ora sengaja ngucapke kuwi.","lang":"jv"}
+{"id":"jv_416","text":"Kowe pancen wong sing wani lan teguh.","lang":"jv"}
+{"id":"jv_417","text":"Iki kudu disepakati bebarengan.","lang":"jv"}
+{"id":"jv_418","text":"Aku mung mbutuhake kesabaranmu sithik maneh.","lang":"jv"}
+{"id":"jv_419","text":"Suwene aku nunggu jawaban iki.","lang":"jv"}
+{"id":"jv_420","text":"Aja nganti nggawe masalah anyar.","lang":"jv"}
+{"id":"jv_421","text":"Aku ngrungokake apa sing kowe rasakake.","lang":"jv"}
+{"id":"jv_422","text":"Iki wektu sing tepat kanggo ngomong bener.","lang":"jv"}
+{"id":"jv_423","text":"Kowe kudu luwih percaya karo kemampuanmu.","lang":"jv"}
+{"id":"jv_424","text":"Sakjane aku mung kepengin bantu.","lang":"jv"}
+{"id":"jv_425","text":"Aja nganti kelangan fokus.","lang":"jv"}
+{"id":"jv_426","text":"Aku pengin ngerti pendapat jujurmu.","lang":"jv"}
+{"id":"jv_427","text":"Iki penting kanggo masa depanmu dhewe.","lang":"jv"}
+{"id":"jv_428","text":"Ayo rembugan nganti rampung.","lang":"jv"}
+{"id":"jv_429","text":"Ora apa-apa yen kowe butuh wektu.","lang":"jv"}
+{"id":"jv_430","text":"Aku ora ngira masalah iki bakal gedhe.","lang":"jv"}
+{"id":"jv_431","text":"Iki dudu salahmu kabeh.","lang":"jv"}
+{"id":"jv_432","text":"Kabeh wong tau nggawe kesalahan.","lang":"jv"}
+{"id":"jv_433","text":"Aku nyoba nampa iki karo legawa.","lang":"jv"}
+{"id":"jv_434","text":"Ojo gampang emosi karo keadaan.","lang":"jv"}
+{"id":"jv_435","text":"Iki bakal dadi cerita penting kanggo kowe.","lang":"jv"}
+{"id":"jv_436","text":"Aku mung pengin hubungan iki tetep apik.","lang":"jv"}
+{"id":"jv_437","text":"Kowe kudu ngati-ati karo keputusan iki.","lang":"jv"}
+{"id":"jv_438","text":"Aku ngerti perasaanmu saiki.","lang":"jv"}
+{"id":"jv_439","text":"Ngomonge kudu pelan lan sopan.","lang":"jv"}
+{"id":"jv_440","text":"Aja nganti nyesel mengko.","lang":"jv"}
+{"id":"jv_441","text":"Iki langkah awal sing apik.","lang":"jv"}
+{"id":"jv_442","text":"Aku bakal nyoba kanggo luwih sabar.","lang":"jv"}
+{"id":"jv_443","text":"Kowe kudu yakin marang dirimu.","lang":"jv"}
+{"id":"jv_444","text":"Iki kabeh mung ujian cilik.","lang":"jv"}
+{"id":"jv_445","text":"Kabeh bakal baik-baik wae mengko.","lang":"jv"}
+{"id":"jv_446","text":"Aku percaya kowe iso ngadhepi iki.","lang":"jv"}
+{"id":"jv_447","text":"Iki pancen ora gampang dingerteni.","lang":"jv"}
+{"id":"jv_448","text":"Aku ora ngerti endi sing bener.","lang":"jv"}
+{"id":"jv_449","text":"Ojo nganti pikiranmu kemana-mana.","lang":"jv"}
+{"id":"jv_450","text":"Iki kudu diputuske bareng-bareng.","lang":"jv"}
+{"id":"jv_451","text":"Aku lagi nyoba nyari solusi.","lang":"jv"}
+{"id":"jv_452","text":"Kowe pancen trampil ing bab iki.","lang":"jv"}
+{"id":"jv_453","text":"Aku ngapresiasi usahamu.","lang":"jv"}
+{"id":"jv_454","text":"Iki bakal dadi pelajaran penting.","lang":"jv"}
+{"id":"jv_455","text":"Ayo terus nyoba nganti sukses.","lang":"jv"}
+{"id":"jv_456","text":"Aku ngerti yen kowe lagi capek.","lang":"jv"}
+{"id":"jv_457","text":"Aja ngremehake kemampuanmu dhéwé.","lang":"jv"}
+{"id":"jv_458","text":"Iki mung tahap awal.","lang":"jv"}
+{"id":"jv_459","text":"Aku percaya kowe bakal luwih apik.","lang":"jv"}
+{"id":"jv_460","text":"Ngenteni kowe ora gawe aku kesel.","lang":"jv"}
+{"id":"jv_461","text":"Aku gelem nulungi kapan wae.","lang":"jv"}
+{"id":"jv_462","text":"Iki mung perkara cilik yen dipikir akèh.","lang":"jv"}
+{"id":"jv_463","text":"Kowe ora perlu wedi.","lang":"jv"}
+{"id":"jv_464","text":"Aku yakin iki bakal rampung apik.","lang":"jv"}
+{"id":"jv_465","text":"Nglangkah sethithik wae wis kemajuan.","lang":"jv"}
+{"id":"jv_466","text":"Aku mikir kowe butuh wektu kanggo tenang.","lang":"jv"}
+{"id":"jv_467","text":"Iki ora gampang kanggo kita loro.","lang":"jv"}
+{"id":"jv_468","text":"Ojo mikir sing aneh-aneh dhisik.","lang":"jv"}
+{"id":"jv_469","text":"Aku pengin ngrungokake critamu sak tenane.","lang":"jv"}
+{"id":"jv_470","text":"Kowe pancen kuat lan tabah.","lang":"jv"}
+{"id":"jv_471","text":"Iki mung kahanan sing kudu dilalui.","lang":"jv"}
+{"id":"jv_472","text":"Aku ngerti tekanan sing kowe rasakake.","lang":"jv"}
+{"id":"jv_473","text":"Aja nganti nyalahke awakmu dhewe.","lang":"jv"}
+{"id":"jv_474","text":"Iki bakal dadi titik balik kanggo kowe.","lang":"jv"}
+{"id":"jv_475","text":"Aku gelem temeni proses iki.","lang":"jv"}
+{"id":"jv_476","text":"Ngomong wae nek ana sing ganjel.","lang":"jv"}
+{"id":"jv_477","text":"Iki ora akhir saka perjuangan.","lang":"jv"}
+{"id":"jv_478","text":"Aja lali karo tujuanmu.","lang":"jv"}
+{"id":"jv_479","text":"Aku bakal ndhukungmu saka mburi.","lang":"jv"}
+{"id":"jv_480","text":"Iki mung awan sing mendhung, ora badai.","lang":"jv"}
+{"id":"jv_481","text":"Kowe kudu luwih percaya karo proses.","lang":"jv"}
+{"id":"jv_482","text":"Aku ora bisa janji, tapi aku bakal nyoba.","lang":"jv"}
+{"id":"jv_483","text":"Iki langkah bijak sing kowe pilih.","lang":"jv"}
+{"id":"jv_484","text":"Aja nganti mandeg nang tengah dalan.","lang":"jv"}
+{"id":"jv_485","text":"Iki kabeh ana sebab lan hikmahe.","lang":"jv"}
+{"id":"jv_486","text":"Aku ngerti pikiranmu lagi ruwet.","lang":"jv"}
+{"id":"jv_487","text":"Aja langsung nyimpulake tanpa mikir.","lang":"jv"}
+{"id":"jv_488","text":"Iki kesempatan kanggo berkembang.","lang":"jv"}
+{"id":"jv_489","text":"Kowe ora perlu sempurna.","lang":"jv"}
+{"id":"jv_490","text":"Aku gelem mbantu ngangkat bebanmu.","lang":"jv"}
+{"id":"jv_491","text":"Iki wektu sing pas kanggo istirahat.","lang":"jv"}
+{"id":"jv_492","text":"Aja nganti ilang arah.","lang":"jv"}
+{"id":"jv_493","text":"Aku yakin kowe ngerti sing bener.","lang":"jv"}
+{"id":"jv_494","text":"Iki bakal dadi kenangan apik mengko.","lang":"jv"}
+{"id":"jv_495","text":"Aku ora bakal ninggal kowe.","lang":"jv"}
+{"id":"jv_496","text":"Ayo maju sethithik-sithik wae.","lang":"jv"}
+{"id":"jv_497","text":"Iki dudu wektu kanggo nyerah.","lang":"jv"}
+{"id":"jv_498","text":"Kowe kudu tetep fokus.","lang":"jv"}
+{"id":"jv_499","text":"Aku nduwe pangarep-arep kanggo kowe.","lang":"jv"}
+{"id":"jv_500","text":"Sabar wae, kabeh bakal mbalik apik mengko.","lang":"jv"}
+
+
+// =============================================================
+// ================== DATASET SUNDA ============================= 
+
+{"id":"su_001","text":"Kumaha damang ayeuna?", "lang":"su"}
+{"id":"su_002","text":"Abdi hoyong naros hal saeutik.", "lang":"su"}
+{"id":"su_003","text":"Ieu teh barang saha?", "lang":"su"}
+{"id":"su_004","text":"Kumaha carana ka dieu?", "lang":"su"}
+{"id":"su_005","text":"Mangga calik heula.", "lang":"su"}
+{"id":"su_006","text":"Naha anjeun tos tuang?", "lang":"su"}
+{"id":"su_007","text":"Kuring bade ka pasar heula.", "lang":"su"}
+{"id":"su_008","text":"Tong hariwang teuing atuh.", "lang":"su"}
+{"id":"su_009","text":"Aya naon ti tadi nyarios kitu?", "lang":"su"}
+{"id":"su_010","text":"Sakedik deui bade sumping.", "lang":"su"}
+{"id":"su_011","text":"Abdi nuhun pisan kana pitulungna.", "lang":"su"}
+{"id":"su_012","text":"Tong waka indit heula.", "lang":"su"}
+{"id":"su_013","text":"Ieu kahayang anjeun kitu?", "lang":"su"}
+{"id":"su_014","text":"Punten abdi terlambat saeutik.", "lang":"su"}
+{"id":"su_015","text":"Saha nu ngantunkeun ieu barang?", "lang":"su"}
+{"id":"su_016","text":"Tiasa pendak engke waé?", "lang":"su"}
+{"id":"su_017","text":"Ieu masalah teu pati gedé.", "lang":"su"}
+{"id":"su_018","text":"Tong era nyarios anu sabenerna.", "lang":"su"}
+{"id":"su_019","text":"Sabaraha harga na ieu teh?", "lang":"su"}
+{"id":"su_020","text":"Sim kuring teu ngartos maksadna.", "lang":"su"}
+{"id":"su_021","text":"Hayu urang bahas saeutik.", "lang":"su"}
+{"id":"su_022","text":"Kumaha upami urang cobian heula?", "lang":"su"}
+{"id":"su_023","text":"Ieu mah ukur hal leutik.", "lang":"su"}
+{"id":"su_024","text":"Sabaraha lami anjeun ngantosan?", "lang":"su"}
+{"id":"su_025","text":"Ti mana anjeun asalna?", "lang":"su"}
+{"id":"su_026","text":"Abdi kantos sumping ka ditu.", "lang":"su"}
+{"id":"su_027","text":"Tong hilap bawa buku na.", "lang":"su"}
+{"id":"su_028","text":"Kumaha kabarna ayeuna?", "lang":"su"}
+{"id":"su_029","text":"Abdi bade istirahat heula.", "lang":"su"}
+{"id":"su_030","text":"Mangga cek deui bilih aya nu lepat.", "lang":"su"}
+{"id":"su_031","text":"Sim kuring nuhun kana pamahamanana.", "lang":"su"}
+{"id":"su_032","text":"Naon anu kajadian kamari?", "lang":"su"}
+{"id":"su_033","text":"Kuring hoyong terang sadayana.", "lang":"su"}
+{"id":"su_034","text":"Tong sieun atuh, aman ieu.", "lang":"su"}
+{"id":"su_035","text":"Naha tiasa langkung jelas?", "lang":"su"}
+{"id":"su_036","text":"Hayu urang damel babarengan.", "lang":"su"}
+{"id":"su_037","text":"Ieu mah teu hese teuing.", "lang":"su"}
+{"id":"su_038","text":"Sabaraha menit deui?", "lang":"su"}
+{"id":"su_039","text":"Abdi parantos siap.", "lang":"su"}
+{"id":"su_040","text":"Dupi ieu sadayana parantos leres?", "lang":"su"}
+{"id":"su_041","text":"Naha kitu pisan caritana?", "lang":"su"}
+{"id":"su_042","text":"Tong ribut teuing nya.", "lang":"su"}
+{"id":"su_043","text":"Aya nu abdi hoyong terang.", "lang":"su"}
+{"id":"su_044","text":"Naon anu anjeun peryogikeun ayeuna?", "lang":"su"}
+{"id":"su_045","text":"Abdi nuju perjalanan ka ditu.", "lang":"su"}
+{"id":"su_046","text":"Mangga didangu heula.", "lang":"su"}
+{"id":"su_047","text":"Sim kuring tiasa nulungan saeutik.", "lang":"su"}
+{"id":"su_048","text":"Hapunten upami abdi kagok.", "lang":"su"}
+{"id":"su_049","text":"Tong hariwang teuing, bade beres.", "lang":"su"}
+{"id":"su_050","text":"Abdi ayeuna keur istirahat.", "lang":"su"}
+{"id":"su_051","text":"Naon maksad anjeun nyarios kitu?", "lang":"su"}
+{"id":"su_052","text":"Kuring nyarios jujur wae.", "lang":"su"}
+{"id":"su_053","text":"Hoyong nginum kopi heula.", "lang":"su"}
+{"id":"su_054","text":"Naon anu anjeun pikirkeun?", "lang":"su"}
+{"id":"su_055","text":"Kuring keur mikir heula.", "lang":"su"}
+{"id":"su_056","text":"Tong buru-buru atuh.", "lang":"su"}
+{"id":"su_057","text":"Naon anu bisa abdi bantu?", "lang":"su"}
+{"id":"su_058","text":"Abdi teu acan dahar.", "lang":"su"}
+{"id":"su_059","text":"Mangga kantunkeun di ditu wae.", "lang":"su"}
+{"id":"su_060","text":"Aya masalah naon ti tadi?", "lang":"su"}
+{"id":"su_061","text":"Kuring teu nyangka bakal kitu.", "lang":"su"}
+{"id":"su_062","text":"Tong salah paham heula.", "lang":"su"}
+{"id":"su_063","text":"Hayu urang diskusikeun deui engke.", "lang":"su"}
+{"id":"su_064","text":"Anjeun kedah langkung ati-ati.", "lang":"su"}
+{"id":"su_065","text":"Sim kuring tos maca sadayana.", "lang":"su"}
+{"id":"su_066","text":"Tong asa nyeri hate.", "lang":"su"}
+{"id":"su_067","text":"Ieu hal penting pikeun anjeun.", "lang":"su"}
+{"id":"su_068","text":"Naha anjeun yakin kana ieu?", "lang":"su"}
+{"id":"su_069","text":"Kuring ngan hoyong ngabantosan.", "lang":"su"}
+{"id":"su_070","text":"Tong hilap simpen berkasna.", "lang":"su"}
+{"id":"su_071","text":"Ieu kapan bakalan rengse?", "lang":"su"}
+{"id":"su_072","text":"Aya hal anu kudu dibenerkeun.", "lang":"su"}
+{"id":"su_073","text":"Kuring henteu yakin kana ieu.", "lang":"su"}
+{"id":"su_074","text":"Mangga punten, abdi nembé dugi.", "lang":"su"}
+{"id":"su_075","text":"Anjeun tos ngadangu berita na?", "lang":"su"}
+{"id":"su_076","text":"Tong panik, tiasa urang bahas.", "lang":"su"}
+{"id":"su_077","text":"Abdi masih aya tugas saeutik.", "lang":"su"}
+{"id":"su_078","text":"Naon karep anjeun ayeuna?", "lang":"su"}
+{"id":"su_079","text":"Kuring ngartos perasaan anjeun.", "lang":"su"}
+{"id":"su_080","text":"Naha tiasa rerencangan heula?", "lang":"su"}
+{"id":"su_081","text":"Abdi henteu tiasa ayeuna.", "lang":"su"}
+{"id":"su_082","text":"Hayu urang tingali hasilna.", "lang":"su"}
+{"id":"su_083","text":"Ieu waleran kangge anjeun.", "lang":"su"}
+{"id":"su_084","text":"Tong hilap ngadamel catetan.", "lang":"su"}
+{"id":"su_085","text":"Sim kuring yakin anjeun tiasa.", "lang":"su"}
+{"id":"su_086","text":"Naon sababna janten kitu?", "lang":"su"}
+{"id":"su_087","text":"Kuring ngan ukur hoyong terang.", "lang":"su"}
+{"id":"su_088","text":"Tong ngadadak kitu atuh.", "lang":"su"}
+{"id":"su_089","text":"Abdi nuju damel di ditu.", "lang":"su"}
+{"id":"su_090","text":"Mangga langkung terangkeun.", "lang":"su"}
+{"id":"su_091","text":"Anjeun kedah langkung teliti.", "lang":"su"}
+{"id":"su_092","text":"Aya bagian anu teu acan rengse.", "lang":"su"}
+{"id":"su_093","text":"Abdi tiasa ngantosan.", "lang":"su"}
+{"id":"su_094","text":"Tong ngawadul heula.", "lang":"su"}
+{"id":"su_095","text":"Hayu urang pastikeun heula.", "lang":"su"}
+{"id":"su_096","text":"Anjeun tos acan siap?", "lang":"su"}
+{"id":"su_097","text":"Sim kuring kedah nyiapkeun heula.", "lang":"su"}
+{"id":"su_098","text":"Ieu mah henteu masalah." , "lang":"su"}
+{"id":"su_099","text":"Tong asa bingung teuing.", "lang":"su"}
+{"id":"su_100","text":"Kuring yakin ieu tiasa rengse.", "lang":"su"}
+{"id":"su_101","text":"Abdi kedah komunikasi heula.", "lang":"su"}
+{"id":"su_102","text":"Ieu barang kedah dijaga hadé.", "lang":"su"}
+{"id":"su_103","text":"Tong hilap tepang engke.", "lang":"su"}
+{"id":"su_104","text":"Aya nu hoyong abdi omongkeun.", "lang":"su"}
+{"id":"su_105","text":"Tong sieun coba hal anyar.", "lang":"su"}
+{"id":"su_106","text":"Sim kuring henteu yakin kana ieu hal.", "lang":"su"}
+{"id":"su_107","text":"Aya anu kedah dipastikeun heula.", "lang":"su"}
+{"id":"su_108","text":"Ieu ngan ukur conto sederhana.", "lang":"su"}
+{"id":"su_109","text":"Kuring kedah mikirkeun deui.", "lang":"su"}
+{"id":"su_110","text":"Anjeun tos kantos ngalakukeun ieu?", "lang":"su"}
+{"id":"su_111","text":"Sim kuring sonten kirim file na.", "lang":"su"}
+{"id":"su_112","text":"Mangga cobian deui.", "lang":"su"}
+{"id":"su_113","text":"Tong buru-buru nyandak kaputusan.", "lang":"su"}
+{"id":"su_114","text":"Abdi tiasa ngabantosan sakedik.", "lang":"su"}
+{"id":"su_115","text":"Ieu butuh waktos rada lami.", "lang":"su"}
+{"id":"su_116","text":"Tong poho mawa kartu na.", "lang":"su"}
+{"id":"su_117","text":"Anjeun kedah langkung ati-ati dina ieu.", "lang":"su"}
+{"id":"su_118","text":"Sim kuring ngartos naon anu kajadian.", "lang":"su"}
+{"id":"su_119","text":"Naha anjeun teu nyarios ti tadi?", "lang":"su"}
+{"id":"su_120","text":"Hayu jalankeun langkah salajengna.", "lang":"su"}
+{"id":"su_121","text":"Kuring yakin anjeun tiasa ngalaksanakeunana.", "lang":"su"}
+{"id":"su_122","text":"Tong hilap beberesih heula.", "lang":"su"}
+{"id":"su_123","text":"Sim kuring bade balik heula.", "lang":"su"}
+{"id":"su_124","text":"Naha ieu tempatna leres?", "lang":"su"}
+{"id":"su_125","text":"Anjeun kedah ngadangu ieu hadé-hadé.", "lang":"su"}
+{"id":"su_126","text":"Kuring hoyong nyaritakeun hal penting.", "lang":"su"}
+{"id":"su_127","text":"Ieu moal gampang pikeun saha wae.", "lang":"su"}
+{"id":"su_128","text":"Hayu urang damel sakumaha tiasa.", "lang":"su"}
+{"id":"su_129","text":"Tong asa dag dig dug kitu atuh.", "lang":"su"}
+{"id":"su_130","text":"Sim kuring peryogi waktos kanggo nyiapkeun.", "lang":"su"}
+{"id":"su_131","text":"Aya hal anu matak bingung.", "lang":"su"}
+{"id":"su_132","text":"Ieu henteu bahaya, tong hariwang.", "lang":"su"}
+{"id":"su_133","text":"Kuring tos nyobian sababaraha cara.", "lang":"su"}
+{"id":"su_134","text":"Mangga tingali ieu bukti na.", "lang":"su"}
+{"id":"su_135","text":"Anjeun tiasa tenang heula di ditu.", "lang":"su"}
+{"id":"su_136","text":"Ieu saé kanggo masa depan anjeun.", "lang":"su"}
+{"id":"su_137","text":"Tong nyalahkeun diri anjeun.", "lang":"su"}
+{"id":"su_138","text":"Kuring hoyong terang hormat anjeun.", "lang":"su"}
+{"id":"su_139","text":"Ieu kedah dirampungkeun ayeuna.", "lang":"su"}
+{"id":"su_140","text":"Sim kuring yakin ieu jalan anu leres.", "lang":"su"}
+{"id":"su_141","text":"Naon anu anjeun tingali tadi?", "lang":"su"}
+{"id":"su_142","text":"Hayu urang bahas langkung rinci.", "lang":"su"}
+{"id":"su_143","text":"Sim kuring ngaraos aya nu ganjil.", "lang":"su"}
+{"id":"su_144","text":"Ieu tiasa janten masalah gede.", "lang":"su"}
+{"id":"su_145","text":"Tong langsung percaya kana sagalana.", "lang":"su"}
+{"id":"su_146","text":"Anjeun kedah langkung getol diajar.", "lang":"su"}
+{"id":"su_147","text":"Kuring masih ngantosan jawaban anjeun.", "lang":"su"}
+{"id":"su_148","text":"Ieu moal kajadian deui mugia.", "lang":"su"}
+{"id":"su_149","text":"Sim kuring ngan ukur hoyong ngabantosan.", "lang":"su"}
+{"id":"su_150","text":"Anjeun tiasa ngagunakeun cara séjén.", "lang":"su"}
+{"id":"su_151","text":"Hayu urang uji coba heula.", "lang":"su"}
+{"id":"su_152","text":"Tong nepi ka hilap deui.", "lang":"su"}
+{"id":"su_153","text":"Kuring nyiapkeun hal penting.", "lang":"su"}
+{"id":"su_154","text":"Naha anjeun tiasa ngawartoskeun langkung jentre?", "lang":"su"}
+{"id":"su_155","text":"Ieu mah gampang pisan.", "lang":"su"}
+{"id":"su_156","text":"Abdi teu hoyong aya kasalahan deui.", "lang":"su"}
+{"id":"su_157","text":"Mangga cek file na.", "lang":"su"}
+{"id":"su_158","text":"Ieu ngan ukur pikeun uji coba.", "lang":"su"}
+{"id":"su_159","text":"Sim kuring teu satuju kana ieu.", "lang":"su"}
+{"id":"su_160","text":"Hayu urang pastikeun sakali deui.", "lang":"su"}
+{"id":"su_161","text":"Anjeun kedah ngantosan giliran.", "lang":"su"}
+{"id":"su_162","text":"Kuring ngarasa capé pisan ayeuna.", "lang":"su"}
+{"id":"su_163","text":"Ieu peryogi perhatian khusus.", "lang":"su"}
+{"id":"su_164","text":"Naha anjeun parantos ngabéjaan ka nu sanes?", "lang":"su"}
+{"id":"su_165","text":"Sim kuring hoyong mastikeun.", "lang":"su"}
+{"id":"su_166","text":"Tong poho nyatet ieu.", "lang":"su"}
+{"id":"su_167","text":"Aya berita anu matak kaget.", "lang":"su"}
+{"id":"su_168","text":"Mangga anjeun istirahat heula.", "lang":"su"}
+{"id":"su_169","text":"Kuring nyarios jujur ti tadi.", "lang":"su"}
+{"id":"su_170","text":"Ieu nyeri di hate pisan.", "lang":"su"}
+{"id":"su_171","text":"Sim kuring kedah milih jalan anu leres.", "lang":"su"}
+{"id":"su_172","text":"Anjeun kedah koordinasi sareng batur.", "lang":"su"}
+{"id":"su_173","text":"Ieu téh henteu fair pikeun anjeun.", "lang":"su"}
+{"id":"su_174","text":"Hayu urang pecahkeun masalahna.", "lang":"su"}
+{"id":"su_175","text":"Sim kuring ngantosan inpormasi tambahan.", "lang":"su"}
+{"id":"su_176","text":"Tong nyieun kaputusan geuwat.", "lang":"su"}
+{"id":"su_177","text":"Anjeun tiasa nambahan ideu deui.", "lang":"su"}
+{"id":"su_178","text":"Ieu kedah dipikirkeun jero-jero.", "lang":"su"}
+{"id":"su_179","text":"Kuring miharep sagalana lancar.", "lang":"su"}
+{"id":"su_180","text":"Naon anu tiasa kuring lakukeun ayeuna?", "lang":"su"}
+{"id":"su_181","text":"Anjeun kedah langkung berani nyoba.", "lang":"su"}
+{"id":"su_182","text":"Sim kuring teu hoyong nyusahkeun.", "lang":"su"}
+{"id":"su_183","text":"Ieu mangrupikeun solusi panghadéna ayeuna.", "lang":"su"}
+{"id":"su_184","text":"Hayu urang coba deui kalayan tenang.", "lang":"su"}
+{"id":"su_185","text":"Sim kuring henteu resep kana ieu hasil.", "lang":"su"}
+{"id":"su_186","text":"Naha anjeun yakin ieu akurat?", "lang":"su"}
+{"id":"su_187","text":"Tong nganggap enteng perkara ieu.", "lang":"su"}
+{"id":"su_188","text":"Kuring baris nyayogikeun datana.", "lang":"su"}
+{"id":"su_189","text":"Hayu urang tingali ti sudut pandang béda.", "lang":"su"}
+{"id":"su_190","text":"Anjeun kedah langkung disiplin.", "lang":"su"}
+{"id":"su_191","text":"Sim kuring mikir ieu teu pas.", "lang":"su"}
+{"id":"su_192","text":"Tong asa panasaran teuing.", "lang":"su"}
+{"id":"su_193","text":"Ieu peryogi bukti tambahan.", "lang":"su"}
+{"id":"su_194","text":"Kuring baris datang engke.", "lang":"su"}
+{"id":"su_195","text":"Anjeun kedah langkung waspada.", "lang":"su"}
+{"id":"su_196","text":"Mangga punten upami kirang merenah.", "lang":"su"}
+{"id":"su_197","text":"Ieu kacida pentingna.", "lang":"su"}
+{"id":"su_198","text":"Tong ragu pikeun naros.", "lang":"su"}
+{"id":"su_199","text":"Kuring yakin anjeun tiasa ngalakonan ieu.", "lang":"su"}
+{"id":"su_200","text":"Hayu urang rampungkeun tugas ieu babarengan.", "lang":"su"}
+{"id":"su_201","text":"Sim kuring masih ngantosan inpormasi ti anjeun.", "lang":"su"}
+{"id":"su_202","text":"Hayu urang bahas ieu langkung jentre.", "lang":"su"}
+{"id":"su_203","text":"Tong hariwang, sagalana bakal saé.", "lang":"su"}
+{"id":"su_204","text":"Kuring ngaraos anjeun capé.", "lang":"su"}
+{"id":"su_205","text":"Ieu moal lami, punten sabar heula.", "lang":"su"}
+{"id":"su_206","text":"Anjeun kedah langkung yakin kana dirina.", "lang":"su"}
+{"id":"su_207","text":"Kuring teu yakin ieu hasilna pas.", "lang":"su"}
+{"id":"su_208","text":"Tong hilap ngirim datana ayeuna.", "lang":"su"}
+{"id":"su_209","text":"Sim kuring terang ieu hésé.", "lang":"su"}
+{"id":"su_210","text":"Naha teu tiasa cobian deui?", "lang":"su"}
+{"id":"su_211","text":"Anjeun kedah reureuh heula.", "lang":"su"}
+{"id":"su_212","text":"Ieu teu kedah dikhawatirkeun.", "lang":"su"}
+{"id":"su_213","text":"Sim kuring masih kantun saeutik deui.", "lang":"su"}
+{"id":"su_214","text":"Naha anjeun gaduh alesan khusus?", "lang":"su"}
+{"id":"su_215","text":"Kuring gaduh solusi anu langkung hadé.", "lang":"su"}
+{"id":"su_216","text":"Tong paduli kana omongan batur.", "lang":"su"}
+{"id":"su_217","text":"Hayu urang tinjau deui sadayana.", "lang":"su"}
+{"id":"su_218","text":"Ieu tiasa janten kasempetan anu saé.", "lang":"su"}
+{"id":"su_219","text":"Anjeun kedah komunikasi langkung saé.", "lang":"su"}
+{"id":"su_220","text":"Kuring yakin anjeun tiasa maju.", "lang":"su"}
+{"id":"su_221","text":"Tong hilap ngajelaskeun alesan na.", "lang":"su"}
+{"id":"su_222","text":"Ieu data kudu dirapihkeun heula.", "lang":"su"}
+{"id":"su_223","text":"Sim kuring parantos damel maksimal.", "lang":"su"}
+{"id":"su_224","text":"Anjeun kedah langkung objektif.", "lang":"su"}
+{"id":"su_225","text":"Kuring teu nyangka bakal aya masalah.", "lang":"su"}
+{"id":"su_226","text":"Tong salempang teuing ngeunaan hal ieu.", "lang":"su"}
+{"id":"su_227","text":"Ieu tiasa urang bahas engke wungkul.", "lang":"su"}
+{"id":"su_228","text":"Anjeun kedah nyiapkeun diri.", "lang":"su"}
+{"id":"su_229","text":"Kuring badé ngabantosan saloba-lobana.", "lang":"su"}
+{"id":"su_230","text":"Tong hariwang kana pujian atawa kritik.", "lang":"su"}
+{"id":"su_231","text":"Ieu mah teu pati penting.", "lang":"su"}
+{"id":"su_232","text":"Sim kuring peryogi panjelasan tambahan.", "lang":"su"}
+{"id":"su_233","text":"Naha anjeun tiasa ngalereskeun ieu?", "lang":"su"}
+{"id":"su_234","text":"Tong gampang nyerep kabar anu teu pasti.", "lang":"su"}
+{"id":"su_235","text":"Sim kuring yakin aya jalan kaluar.", "lang":"su"}
+{"id":"su_236","text":"Hayu urang kersa damel babarengan.", "lang":"su"}
+{"id":"su_237","text":"Anjeun kedah janten langkung kuat.", "lang":"su"}
+{"id":"su_238","text":"Kuring masih teu ngartos tujuan anjeun.", "lang":"su"}
+{"id":"su_239","text":"Ieu butuh kerjasama sadayana.", "lang":"su"}
+{"id":"su_240","text":"Tong ngadagoan teuing, langsung baé.", "lang":"su"}
+{"id":"su_241","text":"Anjeun tiasa nyaritakeun naon waé.", "lang":"su"}
+{"id":"su_242","text":"Sim kuring tiasa nimbangkeun deui.", "lang":"su"}
+{"id":"su_243","text":"Hayu urang tetep fokus.", "lang":"su"}
+{"id":"su_244","text":"Naha anjeun raos teu merenah?", "lang":"su"}
+{"id":"su_245","text":"Kuring peryogi sakedik waktos.", "lang":"su"}
+{"id":"su_246","text":"Ieu tiasa janten jalan hadé.", "lang":"su"}
+{"id":"su_247","text":"Tong kagok nyarios di dieu.", "lang":"su"}
+{"id":"su_248","text":"Kuring yakin anjeun tiasa usaha leuwih.", "lang":"su"}
+{"id":"su_249","text":"Ieu mah teu kedah diributkeun.", "lang":"su"}
+{"id":"su_250","text":"Anjeun kedah langkung terbuka.", "lang":"su"}
+{"id":"su_251","text":"Sim kuring ngartos tekanan anjeun.", "lang":"su"}
+{"id":"su_252","text":"Tong mundur sateuacan nyoba.", "lang":"su"}
+{"id":"su_253","text":"Ieu sora anjeun langkung hadé ayeuna.", "lang":"su"}
+{"id":"su_254","text":"Kuring ngahargaan usaha anjeun.", "lang":"su"}
+{"id":"su_255","text":"Anjeun kedah tenang heula.", "lang":"su"}
+{"id":"su_256","text":"Ieu sanés kasalahan anjeun.", "lang":"su"}
+{"id":"su_257","text":"Sim kuring hoyong langkung terang.", "lang":"su"}
+{"id":"su_258","text":"Tong cicing wae upami gaduh masalah.", "lang":"su"}
+{"id":"su_259","text":"Hayu urang bahas kauntunganana.", "lang":"su"}
+{"id":"su_260","text":"Anjeun kedah leuwih teratur ayeuna.", "lang":"su"}
+{"id":"su_261","text":"Sim kuring sok ngadukung anjeun.", "lang":"su"}
+{"id":"su_262","text":"Tong reuwas heula.", "lang":"su"}
+{"id":"su_263","text":"Ieu hal anu kedah dipertimbangkeun.", "lang":"su"}
+{"id":"su_264","text":"Anjeun tiasa ningali tina dua sisi.", "lang":"su"}
+{"id":"su_265","text":"Kuring hoyong terang seueur hal.", "lang":"su"}
+{"id":"su_266","text":"Tong teu ngindung ka waktu.", "lang":"su"}
+{"id":"su_267","text":"Ieu bakal janten pelajaran penting.", "lang":"su"}
+{"id":"su_268","text":"Anjeun kedah ngembangkeun potensi anjeun.", "lang":"su"}
+{"id":"su_269","text":"Sim kuring sok daék ngabantosan.", "lang":"su"}
+{"id":"su_270","text":"Tong bimbang kana pilihan anjeun.", "lang":"su"}
+{"id":"su_271","text":"Ieu bagian tina prosés.", "lang":"su"}
+{"id":"su_272","text":"Hayu urang ngararancang deui.", "lang":"su"}
+{"id":"su_273","text":"Anjeun kedah langkung tabah.", "lang":"su"}
+{"id":"su_274","text":"Sim kuring janten langkung yakin ayeuna.", "lang":"su"}
+{"id":"su_275","text":"Tong nyarios anu matak nyeri.", "lang":"su"}
+{"id":"su_276","text":"Ieu tiasa ngarobah pandangan anjeun.", "lang":"su"}
+{"id":"su_277","text":"Anjeun tiasa maju sakedik-sakedik.", "lang":"su"}
+{"id":"su_278","text":"Kuring peryogi kasabaran anjeun.", "lang":"su"}
+{"id":"su_279","text":"Ieu kedah dibenahkeun ti awal.", "lang":"su"}
+{"id":"su_280","text":"Sim kuring badé ngalakukeun anu sarua.", "lang":"su"}
+{"id":"su_281","text":"Tong kaleungitan motivasi.", "lang":"su"}
+{"id":"su_282","text":"Ieu hal anu teu diharepkeun.", "lang":"su"}
+{"id":"su_283","text":"Anjeun kedah langkung dewasa.", "lang":"su"}
+{"id":"su_284","text":"Kuring hoyong ngajarkeun anjeun.", "lang":"su"}
+{"id":"su_285","text":"Tong sieun ku kasalahan.", "lang":"su"}
+{"id":"su_286","text":"Ieu tiasa janten mimiti anu hadé.", "lang":"su"}
+{"id":"su_287","text":"Sim kuring ogé ngagaduhan pendapat.", "lang":"su"}
+{"id":"su_288","text":"Anjeun kedah langkung émut kana tujuan.", "lang":"su"}
+{"id":"su_289","text":"Hayu urang atur strategi.", "lang":"su"}
+{"id":"su_290","text":"Kuring henteu yakin jawaban ieu pas.", "lang":"su"}
+{"id":"su_291","text":"Tong mopohokeun hal kahiji.", "lang":"su"}
+{"id":"su_292","text":"Ieu teu kunanaon, santai wae.", "lang":"su"}
+{"id":"su_293","text":"Anjeun kedah ngahemat tanaga.", "lang":"su"}
+{"id":"su_294","text":"Kuring tiasa ningali usaha anjeun.", "lang":"su"}
+{"id":"su_295","text":"Ieu bagian pangheséna ayeuna.", "lang":"su"}
+{"id":"su_296","text":"Anjeun kudu tetep percaya diri.", "lang":"su"}
+{"id":"su_297","text":"Kuring sok aya pikeun anjeun.", "lang":"su"}
+{"id":"su_298","text":"Tong nepi ka panik ayeuna.", "lang":"su"}
+{"id":"su_299","text":"Ieu hal anu penting pisan.", "lang":"su"}
+{"id":"su_300","text":"Hayu urang rampungkeun ieu tugas.", "lang":"su"}
+{"id":"su_301","text":"Sim kuring yakin anjeun tiasa nyanghareupan ieu.", "lang":"su"}
+{"id":"su_302","text":"Tong hilap pikeun tetep tenang.", "lang":"su"}
+{"id":"su_303","text":"Ieu sadayana butuh prosés panjang.", "lang":"su"}
+{"id":"su_304","text":"Anjeun kedah tetep optimis.", "lang":"su"}
+{"id":"su_305","text":"Kuring ngadangu berita ti tadi.", "lang":"su"}
+{"id":"su_306","text":"Tong kantun kabar penting.", "lang":"su"}
+{"id":"su_307","text":"Ieu ngadadak pisan pikeun abdi.", "lang":"su"}
+{"id":"su_308","text":"Sim kuring kedah mariksa deui.", "lang":"su"}
+{"id":"su_309","text":"Anjeun kedah langkung ati-ati dina nyandak léngkah.", "lang":"su"}
+{"id":"su_310","text":"Tong hariwang, ieu tiasa dibenerkeun.", "lang":"su"}
+{"id":"su_311","text":"Kuring sadar ieu henteu gampang.", "lang":"su"}
+{"id":"su_312","text":"Ieu peryogi komunikasi dua arah.", "lang":"su"}
+{"id":"su_313","text":"Mangga disiapkeun sagalana.", "lang":"su"}
+{"id":"su_314","text":"Sim kuring percaya kana kapribadian anjeun.", "lang":"su"}
+{"id":"su_315","text":"Tong teu jujur kana diri sorangan.", "lang":"su"}
+{"id":"su_316","text":"Ieu kedah diputuskeun ayeuna.", "lang":"su"}
+{"id":"su_317","text":"Anjeun kedah ngatur waktos leuwih saé.", "lang":"su"}
+{"id":"su_318","text":"Sim kuring hoyong mendakan solusi anu langkung hadé.", "lang":"su"}
+{"id":"su_319","text":"Tong mopohokeun tujuan utama.", "lang":"su"}
+{"id":"su_320","text":"Ieu tiasa janten titik balik.", "lang":"su"}
+{"id":"su_321","text":"Anjeun tiasa naros iraha waé.", "lang":"su"}
+{"id":"su_322","text":"Kuring sadar yén ieu katingalina hésé.", "lang":"su"}
+{"id":"su_323","text":"Tong kabita ku hal anu teu jelas.", "lang":"su"}
+{"id":"su_324","text":"Ieu moal kajantenan upami anjeun tenang.", "lang":"su"}
+{"id":"su_325","text":"Sim kuring hoyong ngadangu carita anjeun.", "lang":"su"}
+{"id":"su_326","text":"Anjeun kedah konsisten dina usaha.", "lang":"su"}
+{"id":"su_327","text":"Tong gampang ngarah ka pikiran négatif.", "lang":"su"}
+{"id":"su_328","text":"Ieu hal anu teu tiasa dihindari.", "lang":"su"}
+{"id":"su_329","text":"Sim kuring merhatikeun unggal léngkah anjeun.", "lang":"su"}
+{"id":"su_330","text":"Anjeun tiasa milih jalan anu leres.", "lang":"su"}
+{"id":"su_331","text":"Tong ragu-ragu kana poténsi anjeun.", "lang":"su"}
+{"id":"su_332","text":"Ieu tiasa janten pangalaman berharga.", "lang":"su"}
+{"id":"su_333","text":"Kuring ngadukung sagala kaputusan anjeun.", "lang":"su"}
+{"id":"su_334","text":"Anjeun kedah langkung siap.", "lang":"su"}
+{"id":"su_335","text":"Tong nyetél ekspektasi teuing tinggi.", "lang":"su"}
+{"id":"su_336","text":"Ieu hal anu lumrah kajadian.", "lang":"su"}
+{"id":"su_337","text":"Sim kuring bakal ngabantosan nepi rengse.", "lang":"su"}
+{"id":"su_338","text":"Anjeun kedah fokus kana prioritas.", "lang":"su"}
+{"id":"su_339","text":"Tong ngaleungitkeun kasempetan ieu.", "lang":"su"}
+{"id":"su_340","text":"Ieu kedah dibahas dina waktu anu pas.", "lang":"su"}
+{"id":"su_341","text":"Sim kuring ngaraos aya anu kirang.", "lang":"su"}
+{"id":"su_342","text":"Anjeun tiasa ngalereskeun ieu sakedik-sakedik.", "lang":"su"}
+{"id":"su_343","text":"Tong gampang keuna ku godaan.", "lang":"su"}
+{"id":"su_344","text":"Ieu mangrupikeun tangtangan anyar.", "lang":"su"}
+{"id":"su_345","text":"Sim kuring nyiapkeun sadayana kalayan tenang.", "lang":"su"}
+{"id":"su_346","text":"Anjeun kedah nyobian pendekatan anyar.", "lang":"su"}
+{"id":"su_347","text":"Tong gampang nyalahkeun kaayaan.", "lang":"su"}
+{"id":"su_348","text":"Ieu moal rengse upami henteu dimimitian.", "lang":"su"}
+{"id":"su_349","text":"Sim kuring yakin anjeun tiasa diajar gancang.", "lang":"su"}
+{"id":"su_350","text":"Anjeun tiasa narima ieu kalayan lapang dada.", "lang":"su"}
+{"id":"su_351","text":"Tong hilap ngatur energina.", "lang":"su"}
+{"id":"su_352","text":"Ieu peryogi pertimbangan anu jero.", "lang":"su"}
+{"id":"su_353","text":"Sim kuring hoyong ngajaga komunikasi hadé.", "lang":"su"}
+{"id":"su_354","text":"Anjeun kedah nguatkeun tékad.", "lang":"su"}
+{"id":"su_355","text":"Tong gampang nguciwakeun diri.", "lang":"su"}
+{"id":"su_356","text":"Ieu bakal langkung jelas engke.", "lang":"su"}
+{"id":"su_357","text":"Sim kuring tiasa ngartos hal ieu.", "lang":"su"}
+{"id":"su_358","text":"Anjeun kedah ngatur strategi anyar.", "lang":"su"}
+{"id":"su_359","text":"Tong kabawa ku omongan nu teu pasti.", "lang":"su"}
+{"id":"su_360","text":"Ieu moal hésé upami dilakukeun babarengan.", "lang":"su"}
+{"id":"su_361","text":"Sim kuring hoyong anjeun tetep kuat.", "lang":"su"}
+{"id":"su_362","text":"Anjeun kedah ngobrol sareng anu dipercaya.", "lang":"su"}
+{"id":"su_363","text":"Tong murag semangat.", "lang":"su"}
+{"id":"su_364","text":"Ieu mangrupikeun bagian tina perjalanan.", "lang":"su"}
+{"id":"su_365","text":"Sim kuring ngarasa anjeun aya kamajuan.", "lang":"su"}
+{"id":"su_366","text":"Anjeun kedah teras-terasan latihan.", "lang":"su"}
+{"id":"su_367","text":"Tong ngantosan batur pikeun ngamimitian.", "lang":"su"}
+{"id":"su_368","text":"Ieu moal gampil tapi tiasa dilakukeun.", "lang":"su"}
+{"id":"su_369","text":"Sim kuring hoyong anjeun tetep sumanget.", "lang":"su"}
+{"id":"su_370","text":"Anjeun kedah ngabagi beban anjeun.", "lang":"su"}
+{"id":"su_371","text":"Tong poho mariksa hasilna.", "lang":"su"}
+{"id":"su_372","text":"Ieu perlu diuji deui.", "lang":"su"}
+{"id":"su_373","text":"Sim kuring yakin anjeun tiasa meunangkeun ieu.", "lang":"su"}
+{"id":"su_374","text":"Anjeun kedah langkung sabar kana prosésna.", "lang":"su"}
+{"id":"su_375","text":"Tong ngadagoan kesempurnaan.", "lang":"su"}
+{"id":"su_376","text":"Ieu mangrupikeun léngkah anu saé.", "lang":"su"}
+{"id":"su_377","text":"Sim kuring hoyong anjeun tetep waras.", "lang":"su"}
+{"id":"su_378","text":"Anjeun tiasa konsultasi sareng ahli.", "lang":"su"}
+{"id":"su_379","text":"Tong asa kasiksa sorangan.", "lang":"su"}
+{"id":"su_380","text":"Ieu bagian tina pangalaman hirup.", "lang":"su"}
+{"id":"su_381","text":"Sim kuring tiasa ngabantosan dina bagian ieu.", "lang":"su"}
+{"id":"su_382","text":"Anjeun kedah nyieun wates anu jelas.", "lang":"su"}
+{"id":"su_383","text":"Tong nepi ka sasar arah.", "lang":"su"}
+{"id":"su_384","text":"Ieu henteu kedah dibawa émosi.", "lang":"su"}
+{"id":"su_385","text":"Sim kuring ningali poténsi anjeun.", "lang":"su"}
+{"id":"su_386","text":"Anjeun kedah mikirkeun akibatna.", "lang":"su"}
+{"id":"su_387","text":"Tong hariwang, abdi di sisi anjeun.", "lang":"su"}
+{"id":"su_388","text":"Ieu kedah dironjatkeun deui.", "lang":"su"}
+{"id":"su_389","text":"Sim kuring hoyong anjeun berhasil.", "lang":"su"}
+{"id":"su_390","text":"Anjeun kedah ngontrol dirina.", "lang":"su"}
+{"id":"su_391","text":"Tong mopohokeun hal-hal leutik.", "lang":"su"}
+{"id":"su_392","text":"Ieu mangrupa usaha anu hadé.", "lang":"su"}
+{"id":"su_393","text":"Sim kuring peryogi pendapat anjeun.", "lang":"su"}
+{"id":"su_394","text":"Anjeun kedah ngahargaan waktu anjeun.", "lang":"su"}
+{"id":"su_395","text":"Tong kabita ku hal instan.", "lang":"su"}
+{"id":"su_396","text":"Ieu patut dipertimbangkeun.", "lang":"su"}
+{"id":"su_397","text":"Sim kuring nyieun catetan saeutik.", "lang":"su"}
+{"id":"su_398","text":"Anjeun kedah siap kana hal anu anyar.", "lang":"su"}
+{"id":"su_399","text":"Tong hilap pikeun komunikasi saé.", "lang":"su"}
+{"id":"su_400","text":"Ieu mangrupikeun hasil tina usaha anjeun.", "lang":"su"}
+{"id":"su_401","text":"Sim kuring hoyong ningkatkeun usaha urang.", "lang":"su"}
+{"id":"su_402","text":"Anjeun kedah leuwih sabar dina prosés ieu.", "lang":"su"}
+{"id":"su_403","text":"Tong hilap nimbangkeun unggal pilihan.", "lang":"su"}
+{"id":"su_404","text":"Ieu peryogi komitmen anu kuat.", "lang":"su"}
+{"id":"su_405","text":"Sim kuring yakin anjeun tiasa naekeun kualitas diri.", "lang":"su"}
+{"id":"su_406","text":"Anjeun kedah naros upami aya anu teu kahartos.", "lang":"su"}
+{"id":"su_407","text":"Tong gancang nyimpulkeun nanaon.", "lang":"su"}
+{"id":"su_408","text":"Ieu ngan ukur hambalan awal.", "lang":"su"}
+{"id":"su_409","text":"Sim kuring ningali anjeun gaduh bakat gede.", "lang":"su"}
+{"id":"su_410","text":"Anjeun kedah ngajaga motivasi.", "lang":"su"}
+{"id":"su_411","text":"Tong mopohokeun tujuan jangka panjang.", "lang":"su"}
+{"id":"su_412","text":"Ieu bakal janten perjalanan panjang.", "lang":"su"}
+{"id":"su_413","text":"Sim kuring sok ngadukung anjeun.", "lang":"su"}
+{"id":"su_414","text":"Anjeun kedah ngatur prioritas.", "lang":"su"}
+{"id":"su_415","text":"Tong putus asa dina kaayaan ayeuna.", "lang":"su"}
+{"id":"su_416","text":"Ieu mangrupikeun hambalan anu penting.", "lang":"su"}
+{"id":"su_417","text":"Sim kuring yakin anjeun tiasa ningkatkeun diri.", "lang":"su"}
+{"id":"su_418","text":"Anjeun kedah terangkeun maksad anjeun.", "lang":"su"}
+{"id":"su_419","text":"Tong gampang kabawa ku émosi.", "lang":"su"}
+{"id":"su_420","text":"Ieu peryogi strategi anu hadé.", "lang":"su"}
+{"id":"su_421","text":"Sim kuring hoyong ningali anjeun suksés.", "lang":"su"}
+{"id":"su_422","text":"Anjeun kedah teu gopoh dina mutuskeun.", "lang":"su"}
+{"id":"su_423","text":"Tong sieun ménta bantosan.", "lang":"su"}
+{"id":"su_424","text":"Ieu pasti aya hikmahnya.", "lang":"su"}
+{"id":"su_425","text":"Sim kuring tiasa ngabantosan anjeun leuwih jauh.", "lang":"su"}
+{"id":"su_426","text":"Anjeun kedah narima kritik kalayan lapang.", "lang":"su"}
+{"id":"su_427","text":"Tong sok ngarasa sorangan.", "lang":"su"}
+{"id":"su_428","text":"Ieu mangrupikeun prosés pangwangunan diri.", "lang":"su"}
+{"id":"su_429","text":"Sim kuring ngarti perasaan anjeun ayeuna.", "lang":"su"}
+{"id":"su_430","text":"Anjeun kedah ngalakukeun ieu kalayan tenang.", "lang":"su"}
+{"id":"su_431","text":"Tong hilap istirahat cekap.", "lang":"su"}
+{"id":"su_432","text":"Ieu mangrupikeun tangtangan anu lumayan gede.", "lang":"su"}
+{"id":"su_433","text":"Sim kuring tiasa ngabimbing anjeun saeutik-saeutik.", "lang":"su"}
+{"id":"su_434","text":"Anjeun kedah tetep yakin kana jalan anjeun.", "lang":"su"}
+{"id":"su_435","text":"Tong salah sangka heula.", "lang":"su"}
+{"id":"su_436","text":"Ieu peryogi waktos pikeun ngabiasakeun diri.", "lang":"su"}
+{"id":"su_437","text":"Sim kuring yakin ieu moal sia-sia.", "lang":"su"}
+{"id":"su_438","text":"Anjeun kedah nguatkeun mental.", "lang":"su"}
+{"id":"su_439","text":"Tong ngadamel masalah anyar.", "lang":"su"}
+{"id":"su_440","text":"Ieu kedah dipaké salaku pelajaran.", "lang":"su"}
+{"id":"su_441","text":"Sim kuring ningali anjeun geus nyoba sakumaha tiasa.", "lang":"su"}
+{"id":"su_442","text":"Anjeun kedah sadar yén ieu bagian tina perjalanan.", "lang":"su"}
+{"id":"su_443","text":"Tong gampang kuciwa ku kakurangan.", "lang":"su"}
+{"id":"su_444","text":"Ieu mangrupikeun kasempetan pikeun maju.", "lang":"su"}
+{"id":"su_445","text":"Sim kuring hoyong anjeun tetep konsisten.", "lang":"su"}
+{"id":"su_446","text":"Anjeun kedah tiasa narik napas jero.", "lang":"su"}
+{"id":"su_447","text":"Tong kabita ku jalan pintas.", "lang":"su"}
+{"id":"su_448","text":"Ieu peryogi usaha anu tulus.", "lang":"su"}
+{"id":"su_449","text":"Sim kuring yakin anjeun langkung kuat tibatan nu anjeun kira.", "lang":"su"}
+{"id":"su_450","text":"Anjeun kedah maca deui data na.", "lang":"su"}
+{"id":"su_451","text":"Tong hilap nyatet hal penting.", "lang":"su"}
+{"id":"su_452","text":"Ieu mangrupikeun indikator penting.", "lang":"su"}
+{"id":"su_453","text":"Sim kuring bakal nyobian ngajelaskeun deui.", "lang":"su"}
+{"id":"su_454","text":"Anjeun kedah ngalakukeun evaluasi deui.", "lang":"su"}
+{"id":"su_455","text":"Tong nyerah sanajan hésé.", "lang":"su"}
+{"id":"su_456","text":"Ieu bakal janten batu loncatan.", "lang":"su"}
+{"id":"su_457","text":"Sim kuring yakin anjeun bakal langkung stabil.", "lang":"su"}
+{"id":"su_458","text":"Anjeun kedah ngalatih disiplin diri.", "lang":"su"}
+{"id":"su_459","text":"Tong poho kana detil-detil kecil.", "lang":"su"}
+{"id":"su_460","text":"Ieu mangrupikeun bagian tina pangwangunan sikap.", "lang":"su"}
+{"id":"su_461","text":"Sim kuring yakin anjeun tiasa meuntas ujian ieu.", "lang":"su"}
+{"id":"su_462","text":"Anjeun kedah tetep lembut dina nyarios.", "lang":"su"}
+{"id":"su_463","text":"Tong kabawa ku kabingungan.", "lang":"su"}
+{"id":"su_464","text":"Ieu peryogi konsentrasi maksimal.", "lang":"su"}
+{"id":"su_465","text":"Sim kuring yakin anjeun tiasa ngalaksanakeun tugas ieu.", "lang":"su"}
+{"id":"su_466","text":"Anjeun kedah nahan diri tina émosi.", "lang":"su"}
+{"id":"su_467","text":"Tong hilap nyocogkeun data na.", "lang":"su"}
+{"id":"su_468","text":"Ieu mangrupakeun hasil tina dedikasi.", "lang":"su"}
+{"id":"su_469","text":"Sim kuring percaya anjeun bakal langkung maju.", "lang":"su"}
+{"id":"su_470","text":"Anjeun kedah nguatkeun rasa percaya diri.", "lang":"su"}
+{"id":"su_471","text":"Tong asa ragu ku kaputusan sorangan.", "lang":"su"}
+{"id":"su_472","text":"Ieu salaku uji mental anjeun.", "lang":"su"}
+{"id":"su_473","text":"Sim kuring hoyong anjeun tetep nyoba.", "lang":"su"}
+{"id":"su_474","text":"Anjeun kedah nyusun ulang strategi.", "lang":"su"}
+{"id":"su_475","text":"Tong mopohokeun tujuan pribadi.", "lang":"su"}
+{"id":"su_476","text":"Ieu bakal janten tonggak anyar pikeun anjeun.", "lang":"su"}
+{"id":"su_477","text":"Sim kuring sok aya dina sisi anjeun.", "lang":"su"}
+{"id":"su_478","text":"Anjeun kedah ngatur ulang prioritas hirup.", "lang":"su"}
+{"id":"su_479","text":"Tong ngadagoan hasil instan.", "lang":"su"}
+{"id":"su_480","text":"Ieu mah ngan ukur awalna wungkul.", "lang":"su"}
+{"id":"su_481","text":"Sim kuring yakin anjeun tiasa adaptasi.", "lang":"su"}
+{"id":"su_482","text":"Anjeun kedah narima hal anyar kalayan lega.", "lang":"su"}
+{"id":"su_483","text":"Tong sawan kana hal anu teu pasti.", "lang":"su"}
+{"id":"su_484","text":"Ieu mangrupikeun cara pikeun ngaronjatkeun diri.", "lang":"su"}
+{"id":"su_485","text":"Sim kuring ngahargaan usaha anjeun sadayana.", "lang":"su"}
+{"id":"su_486","text":"Anjeun kedah ngembangkeun wawasan anyar.", "lang":"su"}
+{"id":"su_487","text":"Tong leungitkeun arah.", "lang":"su"}
+{"id":"su_488","text":"Ieu mangrupikeun prosés panjang.", "lang":"su"}
+{"id":"su_489","text":"Sim kuring percaya ieu bakal aya hasilna.", "lang":"su"}
+{"id":"su_490","text":"Anjeun kedah ngahargaan diri sorangan.", "lang":"su"}
+{"id":"su_491","text":"Tong nyieun kabiasaan anu goréng.", "lang":"su"}
+{"id":"su_492","text":"Ieu mangrupikeun latihan pikeun kapribadian.", "lang":"su"}
+{"id":"su_493","text":"Sim kuring hoyong ningali kamajuan anjeun.", "lang":"su"}
+{"id":"su_494","text":"Anjeun kedah terangkeun naon anu dipikahoyong.", "lang":"su"}
+{"id":"su_495","text":"Tong bingung ku pilihan anu seueur.", "lang":"su"}
+{"id":"su_496","text":"Ieu peryogi evaluasi unggal léngkah.", "lang":"su"}
+{"id":"su_497","text":"Sim kuring yakin anjeun tiasa ngalengkepan ieu.", "lang":"su"}
+{"id":"su_498","text":"Anjeun kedah sadar kana kamajuan sorangan.", "lang":"su"}
+{"id":"su_499","text":"Tong pegat harepan.", "lang":"su"}
+{"id":"su_500","text":"Ieu mangrupikeun hasil anu luar biasa pikeun anjeun.", "lang":"su"}
+
